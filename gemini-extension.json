@@ -1,0 +1,11 @@
+{
+  "name": "userworthy",
+  "version": "1.0.0",
+  "description": "Check if your live apps are working: uptime, HTTPS, exposed keys, open database tables, email setup and what changed. Read-only.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "userworthy": {
+      "httpUrl": "https://userworthy.app/api/public/mcp"
+    }
+  }
+}
